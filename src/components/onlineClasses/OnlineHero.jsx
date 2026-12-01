@@ -1,12 +1,13 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { FaVideo, FaPlayCircle, FaArrowRight, FaStar, FaCheckCircle } from 'react-icons/fa';
+import onlineHero from '../../assets/images/OnlineHero.webp';
 
 const OnlineHero = () => {
   const navigate = useNavigate();
 
   return (       
-    <section className="bg-teal-900 text-white pt-24 pb-20 md:pt-32 md:pb-28 relative overflow-hidden flex flex-col items-center min-h-[90vh]">
+    <section className="bg-teal-900 text-white pt-12 pb-20 md:pt-22 md:pb-20 relative overflow-hidden flex flex-col items-center min-h-[90vh]">
 
       <div className="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=')]"></div>
       <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
@@ -55,7 +56,7 @@ const OnlineHero = () => {
             <div className="absolute inset-0 bg-gradient-to-b lg:bg-gradient-to-r from-teal-950/80 via-transparent to-transparent z-10"></div>
             
             <img 
-              src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+              src={onlineHero}
               alt="IES Online Portal" 
               className="absolute inset-0 w-full h-full object-cover" 
             />
