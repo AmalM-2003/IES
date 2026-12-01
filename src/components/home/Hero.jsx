@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaArrowRight, FaAward } from 'react-icons/fa';
-import Hero1 from '../../assets/images/Home/Hero4.webp';
+import Hero1 from '../../assets/images/Home/Hero.webp';
 import { Link } from 'react-router-dom';
 
 

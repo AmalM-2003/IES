@@ -11,9 +11,9 @@ import OnlineClasses from './Pages/OnlineClasses';
 import Courses from './Pages/Courses';
 import Blog from './Pages/Blog';
 import PrivacyPolicy from './Pages/PrivacyPolicyPage';
-import TermsAndConditions from './Pages/TermsAndConditions'
+import TermsAndConditions from './Pages/TermsAndConditions';
 
-
+import CareerPopup from "./components/CarrerPopup";
 import Footer from "./components/Footer";
 
 function App() {
@@ -37,6 +37,7 @@ function App() {
         </main>
         <Footer />
       </div>
+      <CareerPopup />
     </Router>
   );
 }

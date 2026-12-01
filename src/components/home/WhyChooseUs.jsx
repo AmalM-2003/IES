@@ -29,7 +29,7 @@ const WhyChooseUs = () => {
               <div className="bg-slate-800/80 backdrop-blur-md p-8 rounded-3xl border border-slate-600 hover:bg-slate-700 transition-colors relative overflow-hidden">
                 <span className="absolute -right-4 -bottom-8 text-8xl font-black text-white/[0.05] z-0 pointer-events-none">01</span>
                 <div className="relative z-10">
-                  <h4 className="font-bold text-xl mb-3 text-teal-300">35 Years Legacy</h4>
+                  <h4 className="font-bold text-xl mb-3 text-teal-300">35+ Years Legacy</h4>
                   <p className="text-sm text-slate-300 leading-relaxed font-medium">Decades of dedicated coaching experience helping aspirants secure bank posts.</p>
                 </div>
               </div>

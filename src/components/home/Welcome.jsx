@@ -17,7 +17,7 @@ const Welcome = () => {
             </h2>
           </div>
           <p className="text-slate-800 leading-relaxed text-lg">
-            We proudly claim that we are a credible and dependable banking service training institute of high reputation. We have already moulded more than <strong className="text-teal-950 font-extrabold">33,000+ bank employees</strong> within a span of 35 years. 
+            We proudly claim that we are a credible and dependable banking service training institute of high reputation. We have already moulded more than <strong className="text-teal-950 font-extrabold">33,000+ bank employees</strong> within a span of 35+ years. 
           </p>
           <p className="text-slate-800 leading-relaxed text-lg">
             So many vacancies are being expected in two or three years in different banks. We take up this challenge and plan a constant, aggressive move to impart instruction and skill for prospective bank employees.
