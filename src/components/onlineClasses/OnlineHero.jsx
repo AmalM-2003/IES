@@ -34,7 +34,7 @@ const OnlineHero = () => {
             
             <ul className="space-y-4 mb-10">
               <li className="flex items-center gap-3 text-teal-100 font-medium">
-                <FaCheckCircle className="text-emerald-400 text-lg" /> Preparation for Bank, SSC & Railway
+                <FaCheckCircle className="text-emerald-400 text-lg" /> Preparation for Bank, Insurance
               </li>
               <li className="flex items-center gap-3 text-teal-100 font-medium">
                 <FaCheckCircle className="text-emerald-400 text-lg" /> 24/7 Access to Recorded Classes

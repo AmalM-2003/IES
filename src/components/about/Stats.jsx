@@ -7,7 +7,7 @@ const  Stats = () => {
     <section className="bg-teal-900 py-20 relative overflow-hidden">
       <img  src={StatsImg} className="absolute inset-0 w-full h-full object-cover object-center opacity-10 mix-blend-overlay pointer-events-none"/>
       <div className="container mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {statsData.map((stat) => (
             <div 
               key={stat.id} 

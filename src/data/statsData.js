@@ -14,6 +14,11 @@ const statsData = [
     count: "500 +",
     label: "students/year",
   },
+  {
+    id: 4,
+    count: "100%",
+    label: "Online Classes Available",
+  },
 ];
 
 export default statsData;

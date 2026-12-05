@@ -27,8 +27,8 @@ const SuccessVideos = () => {
               Stories That Inspire
             </h2>
             <p className="mt-2 text-slate-600 text-sm md:text-base">
-              Hear directly from IES Academy Kollam achievers as they share
-              their preparation journey and exam milestones.
+              Hear directly from some of our achievers at IES Academy Kollam as 
+              they share their preparation journey and exam milestones.
             </p>
           </div>
 

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { NavLink, Link, useNavigate } from "react-router-dom";
 import { Menu, X } from "lucide-react";
-import logo from "../assets/images/Logo.webp";
+import logo from "../assets/images/Logo.png";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
