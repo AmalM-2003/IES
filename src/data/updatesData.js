@@ -14,7 +14,7 @@ const updatesList = [
   },
   {
     id: 4,
-    title: "The New Batch Will Start on 25 Nov 2026"
+    title: "The New Batch Will Start on 14 Dec 2026"
   }
 ];
 

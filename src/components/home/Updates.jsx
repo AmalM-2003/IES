@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import {FaBell, FaArrowRight } from "react-icons/fa";
-import updatesList from "../../data/UpdatesData";
+import updatesList from "../../data/updatesData";
 import UpdatesPopup from "./UpdatesPopup";
 import { Link } from "react-router-dom";
 

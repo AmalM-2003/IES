@@ -1,5 +1,5 @@
 import React from 'react';
-import updatesList from '../../data/UpdatesData'
+import updatesList from '../../data/updatesData'
 
 const Ticker = () => {
   return (
@@ -15,7 +15,7 @@ const Ticker = () => {
             </p>
           </div>
           <div className="flex items-center gap-3 bg-white px-4 py-1 rounded-full text-sm font-semibold shadow-sm border border-gray-200 cursor-pointer hover:bg-gray-50 transition">
-            <span className="text-slate-800">Bank | Insurance</span>
+            <span className="text-slate-800">Bank | SSC</span>
             {/* <span className="text-emerald-600 text-[10px]">▼</span> */}
           </div>
         </div>
